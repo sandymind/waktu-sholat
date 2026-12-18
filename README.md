@@ -42,3 +42,7 @@ Ubah `CITY`, `LAT`, `LNG`, `TZ_OFFSET`, dan `ZONE` di `app/src/main/java/id/wakt
 Beberapa merek HP (Xiaomi, Oppo, Vivo, Realme) suka mematikan alarm aplikasi di background.
 Kalau notifikasi azan tidak muncul, buka Pengaturan > Aplikasi > Waktu Sholat Palu > Baterai,
 lalu pilih "Tanpa pembatasan" / izinkan autostart.
+
+## Lisensi
+
+Kode: [MIT](LICENSE). Rekaman azan tidak termasuk dan tidak disertakan di repo ini.

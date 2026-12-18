@@ -61,5 +61,5 @@ Komunikasi dengan pemilik project dalam **Bahasa Indonesia**.
 
 ## Aturan kerja
 
-- Folder ini **belum repo git**. Sebaiknya `git init` + remote privat agar riwayat aman (cek `.gitignore` sudah mengecualikan kunci).
+- Repo git **publik**: https://github.com/sandymind/waktu-sholat (lisensi MIT). Sebelum commit, pastikan tidak ada file rahasia/pribadi yang ikut: kunci, `google-services.json`, rekaman azan, `future-update.txt`, `docs/progress.md` sudah di `.gitignore`.
 - Di akhir sesi kerja, perbarui [docs/progress.md](docs/progress.md). Keputusan baru yang berlaku jangka panjang ditambahkan ke file ini; perubahan produk besar juga ke PRD.
