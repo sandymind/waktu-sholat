@@ -1,0 +1,11 @@
+# Semua kabupaten/kota Indonesia berdasarkan kode wilayah Kemendagri (P2588, format "NN.NN"),
+# beserta koordinat wilayah dan koordinat ibu kotanya. Sumber: Wikidata (CC0).
+SELECT ?item ?itemLabel ?class ?code ?coord ?capital ?capitalLabel ?capCoord WHERE {
+  ?item wdt:P2588 ?code .
+  FILTER(REGEX(?code, "^[0-9]{2}[.][0-9]{2}$"))
+  FILTER NOT EXISTS { ?item wdt:P576 ?end }
+  OPTIONAL { ?item wdt:P31 ?class }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  OPTIONAL { ?item wdt:P36 ?capital . OPTIONAL { ?capital wdt:P625 ?capCoord } }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "id,en". }
+}

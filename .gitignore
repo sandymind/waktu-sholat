@@ -1,0 +1,29 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+
+# Kunci upload Play Store: simpan cadangannya di tempat aman, jangan di-commit
+keystore.properties
+*.jks
+*.keystore
+
+# Kunci server Firebase (push azan): JANGAN di-commit / dibagikan
+push/service-account.json
+*-firebase-adminsdk-*.json
+
+# Tidak ikut repo publik
+# - Konfigurasi Firebase per proyek
+app/src/*/google-services.json
+google-services.json
+# - Rekaman azan (hak pakai rekaman milik pemiliknya; siapkan sendiri)
+app/src/main/res/raw/*.mp3
+audio-sumber/
+# - Catatan internal (nama penguji, order jasa tester)
+future-update.txt
+docs/progress.md
+# - Video, log crash JVM, keluaran sementara
+*.mp4
+hs_err_pid*.log
+replay_pid*.log

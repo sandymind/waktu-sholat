@@ -1,0 +1,7 @@
+<resources>
+    <!-- Android 12+: splash bawaan sistem memakai ikon aplikasi di atas latar hijau -->
+    <style name="LaunchTheme" parent="AppTheme">
+        <item name="android:windowSplashScreenBackground">@color/green</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>

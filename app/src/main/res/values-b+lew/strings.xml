@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Basa Kaili (Ledo).
+
+    CARA MENERJEMAHKAN: hapus tanda komentar pada baris yang ingin diterjemahkan,
+    lalu ganti teks Indonesianya dengan bahasa Kaili.
+    Teks yang belum diterjemahkan otomatis tampil dalam Bahasa Indonesia.
+    Jangan ubah kode seperti %1$s, %2$s, %1$d, \n, &amp; (itu diisi otomatis oleh aplikasi).
+-->
+<resources>
+    <!--
+    <string name="app_name">Waktu Sholat</string>
+    <string name="back">Kembali</string>
+
+    <string name="next_prayer">Menuju %1$s • %2$s</string>
+    <string name="azan_switch">Notifikasi &amp; suara azan</string>
+    <string name="azan_test">Tes suara azan</string>
+    <string name="exact_alarm_title">Izinkan alarm tepat waktu</string>
+    <string name="exact_alarm_desc">Tanpa izin ini, Android bisa menunda azan beberapa menit dari waktu sholat.</string>
+    <string name="exact_alarm_button">Buka pengaturan</string>
+    <string name="exact_alarm_dialog">Agar azan berbunyi tepat pada waktunya, izinkan \"Alarm &amp; pengingat\" untuk aplikasi ini.\n\nTanpa izin ini, Android dapat menunda azan beberapa menit, terutama saat HP tidak dipakai.</string>
+    <string name="exact_alarm_allow">Izinkan</string>
+    <string name="later">Nanti</string>
+    <string name="diag_exact_ok">✓ Alarm tepat waktu: diizinkan</string>
+    <string name="diag_exact_missing">⚠ Alarm tepat waktu: belum diizinkan (azan bisa terlambat)</string>
+    <string name="diag_last">Azan terakhir: %1$s, jadwal %2$s, berbunyi %3$s %4$s</string>
+    <string name="diag_on_time">(tepat waktu)</string>
+    <string name="diag_late">(terlambat %1$d menit)</string>
+    <string name="diag_last_none">Azan terakhir: belum ada</string>
+    <string name="footer_method">Metode Kemenag RI • Subuh 20° • Isya 18° • Ihtiyat 2 menit\nGeser notifikasi untuk menghentikan azan</string>
+
+    <string name="prayer_imsak">Imsak</string>
+    <string name="prayer_subuh">Subuh</string>
+    <string name="prayer_terbit">Terbit</string>
+    <string name="prayer_dzuhur">Dzuhur</string>
+    <string name="prayer_ashar">Ashar</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isya">Isya</string>
+
+    <string name="channel_name">Azan</string>
+    <string name="channel_desc">Notifikasi masuk waktu sholat dengan suara azan</string>
+    <string name="notif_title">Waktu %1$s (%2$s %3$s)</string>
+    <string name="notif_text">Telah masuk waktu sholat %1$s untuk wilayah %2$s dan sekitarnya.</string>
+
+    <string name="settings_title">Pengaturan</string>
+    <string name="language">Bahasa</string>
+    <string name="location">Lokasi jadwal sholat</string>
+    <string name="location_note">Jadwal dan notifikasi azan otomatis mengikuti lokasi yang dipilih.</string>
+    <string name="search_city">Cari kota atau provinsi…</string>
+    <string name="sound_section">Suara azan</string>
+    <string name="sound_azan">Suara azan</string>
+    <string name="sound_alarm">Suara alarm bawaan HP</string>
+    <string name="volume">Volume</string>
+    <string name="volume_note">Mengikuti volume alarm HP. Jika tetap pelan atau tidak terdengar, naikkan volume alarm HP.</string>
+    <string name="preview">▶ Dengarkan</string>
+    <string name="preview_stop">■ Berhenti</string>
+    <string name="stop_azan">Hentikan azan</string>
+
+    <string name="zikir_title">Zikir &amp; Tasbih</string>
+    <string name="vibrate_switch">Getar saat menghitung</string>
+    <string name="vibrate_desc">Getar singkat tiap ketukan, getar panjang saat hitungan tercapai</string>
+    <string name="tasbih_title">Tasbih digital</string>
+    <string name="tasbih_hint">Ketuk kotak hijau • getar panjang tiap %1$d</string>
+    <string name="tap_to_count">Ketuk untuk menghitung</string>
+    <string name="reset">Reset</string>
+    <string name="zikir_header">Zikir setelah sholat</string>
+    <string name="zikir_reset_all">Ulangi</string>
+    <string name="zikir_hint">Ketuk kartu untuk menghitung bacaan</string>
+    <string name="zikir_reset_one">↺ Ulangi</string>
+    <string name="zikir_reset_one_desc">Ulangi hitungan zikir ini</string>
+
+    <string name="z_istighfar_t">Istighfar</string>
+    <string name="z_istighfar_a">Aku memohon ampun kepada Allah.</string>
+    <string name="z_salam_t">Doa keselamatan</string>
+    <string name="z_salam_a">Ya Allah, Engkaulah As-Salām dan dari-Mu keselamatan. Maha Berkah Engkau, wahai Pemilik keagungan dan kemuliaan.</string>
+    <string name="z_kursi_t">Ayat Kursi</string>
+    <string name="z_kursi_a">QS. Al-Baqarah: 255</string>
+    <string name="z_tasbih_t">Tasbih</string>
+    <string name="z_tasbih_a">Maha Suci Allah.</string>
+    <string name="z_tahmid_t">Tahmid</string>
+    <string name="z_tahmid_a">Segala puji bagi Allah.</string>
+    <string name="z_takbir_t">Takbir</string>
+    <string name="z_takbir_a">Allah Maha Besar.</string>
+    <string name="z_tahlil_t">Tahlil (penyempurna 100)</string>
+    <string name="z_tahlil_a">Tiada Tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Maha Kuasa atas segala sesuatu.</string>
+    -->
+</resources>

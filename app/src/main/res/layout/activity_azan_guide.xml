@@ -1,0 +1,201 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green_dark"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/back"
+            android:gravity="center"
+            android:text="←"
+            android:textColor="@android:color/white"
+            android:textSize="24sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="@string/guide_title"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_sheet">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvDevice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/accent_text"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/guide_intro"
+                android:textColor="@color/text"
+                android:textSize="14sp" />
+
+            <!-- Widget layar utama (wajib di Infinix/Tecno: aplikasi dengan widget tidak dibekukan XOS) -->
+            <LinearLayout style="@style/GuideCard">
+
+                <LinearLayout style="@style/GuideCardHeader">
+                    <TextView
+                        style="@style/GuideCardTitle"
+                        android:text="@string/guide_widget_title" />
+                    <TextView
+                        android:id="@+id/tvWidgetStatus"
+                        style="@style/GuideCardStatus" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvWidgetDesc"
+                    style="@style/GuideCardDesc" />
+
+                <Button
+                    android:id="@+id/btnWidget"
+                    style="@style/GuideCardButton"
+                    android:text="@string/guide_widget_button" />
+            </LinearLayout>
+
+            <!-- 1. Alarm & pengingat -->
+            <LinearLayout
+                android:id="@+id/cardExact"
+                style="@style/GuideCard">
+
+                <LinearLayout style="@style/GuideCardHeader">
+                    <TextView
+                        style="@style/GuideCardTitle"
+                        android:text="@string/guide_exact_title" />
+                    <TextView
+                        android:id="@+id/tvExactStatus"
+                        style="@style/GuideCardStatus" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/GuideCardDesc"
+                    android:text="@string/guide_exact_desc" />
+
+                <Button
+                    android:id="@+id/btnExact"
+                    style="@style/GuideCardButton"
+                    android:text="@string/guide_open_setting" />
+            </LinearLayout>
+
+            <!-- 2. Baterai tanpa batasan -->
+            <LinearLayout style="@style/GuideCard">
+
+                <LinearLayout style="@style/GuideCardHeader">
+                    <TextView
+                        style="@style/GuideCardTitle"
+                        android:text="@string/guide_battery_title" />
+                    <TextView
+                        android:id="@+id/tvBatteryStatus"
+                        style="@style/GuideCardStatus" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvBatteryDesc"
+                    style="@style/GuideCardDesc" />
+
+                <Button
+                    android:id="@+id/btnBattery"
+                    style="@style/GuideCardButton"
+                    android:text="@string/guide_open_app_info" />
+            </LinearLayout>
+
+            <!-- 3. Mulai otomatis -->
+            <LinearLayout style="@style/GuideCard">
+
+                <TextView
+                    style="@style/GuideCardTitle"
+                    android:layout_width="match_parent"
+                    android:text="@string/guide_autostart_title" />
+
+                <TextView
+                    android:id="@+id/tvAutostartDesc"
+                    style="@style/GuideCardDesc" />
+
+                <Button
+                    android:id="@+id/btnAutostart"
+                    style="@style/GuideCardButton"
+                    android:text="@string/guide_open_setting" />
+            </LinearLayout>
+
+            <!-- 4. Kunci di daftar aplikasi terbaru -->
+            <LinearLayout style="@style/GuideCard">
+
+                <TextView
+                    style="@style/GuideCardTitle"
+                    android:layout_width="match_parent"
+                    android:text="@string/guide_lock_title" />
+
+                <TextView
+                    style="@style/GuideCardDesc"
+                    android:text="@string/guide_lock_desc" />
+            </LinearLayout>
+
+            <!-- 5. Tes -->
+            <LinearLayout style="@style/GuideCard">
+
+                <TextView
+                    style="@style/GuideCardTitle"
+                    android:layout_width="match_parent"
+                    android:text="@string/guide_test_title" />
+
+                <TextView
+                    style="@style/GuideCardDesc"
+                    android:text="@string/guide_test_desc" />
+
+                <Button
+                    android:id="@+id/btnTest"
+                    style="@style/GuideCardButton"
+                    android:text="@string/azan_test" />
+
+                <Button
+                    android:id="@+id/btnTestAlarm"
+                    style="@style/GuideCardButton"
+                    android:text="@string/guide_test_alarm" />
+
+                <TextView
+                    android:id="@+id/tvTestResult"
+                    style="@style/GuideCardDesc"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/guide_note"
+                android:textColor="@color/text_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

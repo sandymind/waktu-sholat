@@ -1,0 +1,78 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/wCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Kota Palu • WITA"
+        android:textColor="#CCFFFFFF"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/wNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Ashar 14:55"
+            android:textColor="#FFFFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Chronometer
+            android:id="@+id/wCountdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <LinearLayout android:id="@+id/wCellSubuh" style="@style/WidgetCell">
+            <TextView android:id="@+id/wSubuh" style="@style/WidgetName" android:text="Subuh" />
+            <TextView android:id="@+id/wSubuhTime" style="@style/WidgetTime" android:text="04:36" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/wCellDzuhur" style="@style/WidgetCell">
+            <TextView android:id="@+id/wDzuhur" style="@style/WidgetName" android:text="Dzuhur" />
+            <TextView android:id="@+id/wDzuhurTime" style="@style/WidgetTime" android:text="11:55" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/wCellAshar" style="@style/WidgetCell">
+            <TextView android:id="@+id/wAshar" style="@style/WidgetName" android:text="Ashar" />
+            <TextView android:id="@+id/wAsharTime" style="@style/WidgetTime" android:text="14:55" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/wCellMaghrib" style="@style/WidgetCell">
+            <TextView android:id="@+id/wMaghrib" style="@style/WidgetName" android:text="Maghrib" />
+            <TextView android:id="@+id/wMaghribTime" style="@style/WidgetTime" android:text="17:59" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/wCellIsya" style="@style/WidgetCell">
+            <TextView android:id="@+id/wIsya" style="@style/WidgetName" android:text="Isya" />
+            <TextView android:id="@+id/wIsyaTime" style="@style/WidgetTime" android:text="19:07" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

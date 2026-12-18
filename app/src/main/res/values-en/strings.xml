@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prayer Times</string>
+    <string name="back">Back</string>
+
+    <string name="next_prayer">Next: %1$s • %2$s</string>
+    <string name="azan_switch">Adhan notification &amp; sound</string>
+    <string name="azan_test">Test adhan sound</string>
+    <string name="countdown_switch">Show countdown in notification</string>
+    <string name="countdown_channel">Prayer time countdown</string>
+    <string name="mosque_nearby">Nearby mosques</string>
+    <string name="mosque_query">mosque</string>
+    <string name="exact_alarm_title">Allow exact alarms</string>
+    <string name="exact_alarm_desc">Without this permission, Android may delay the adhan by a few minutes.</string>
+    <string name="exact_alarm_button">Open settings</string>
+    <string name="exact_alarm_dialog">To make the adhan play exactly on time, allow \"Alarms &amp; reminders\" for this app.\n\nWithout it, Android may delay the adhan by a few minutes, especially when the phone is idle.</string>
+    <string name="exact_alarm_allow">Allow</string>
+    <string name="later">Later</string>
+    <string name="diag_exact_ok">✓ Exact alarms: allowed</string>
+    <string name="diag_exact_missing">⚠ Exact alarms: not allowed (adhan may be late)</string>
+    <string name="diag_last">Last adhan: %1$s, scheduled %2$s, played %3$s %4$s</string>
+    <string name="diag_on_time">(on time)</string>
+    <string name="diag_late">(%1$d min late)</string>
+    <string name="diag_last_none">Last adhan: none yet</string>
+    <string name="diag_battery_ok">✓ Battery: unrestricted</string>
+    <string name="diag_battery_missing">⚠ Battery: restricted (adhan may not play when the app is closed)</string>
+    <string name="guide_offer">%1$s phones often stop apps in the background, so the adhan may not play when the app is closed.\n\nSet it up once so the adhan always plays.</string>
+    <string name="guide_offer_yes">See the guide</string>
+    <string name="footer_method">Indonesian Ministry of Religious Affairs method • Fajr 20° • Isha 18° • +2 min precaution\nSwipe the notification away to stop the adhan</string>
+
+    <string name="prayer_imsak">Imsak</string>
+    <string name="prayer_subuh">Fajr</string>
+    <string name="prayer_terbit">Sunrise</string>
+    <string name="prayer_dzuhur">Dhuhr</string>
+    <string name="prayer_ashar">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isya">Isha</string>
+
+    <string name="channel_name">Adhan</string>
+    <string name="channel_desc">Prayer time notifications with adhan sound</string>
+    <string name="notif_title">%1$s time (%2$s %3$s)</string>
+    <string name="notif_text">It is now time for %1$s prayer in %2$s and surrounding areas.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="location">Prayer times location</string>
+    <string name="location_note">Prayer times and adhan notifications follow the selected location.</string>
+    <string name="search_city">Search regency, city, or province…</string>
+    <string name="search_empty">No results. Try another regency, city, or province.</string>
+    <string name="change_location">Change</string>
+    <string name="sound_section">Adhan sound</string>
+    <string name="sound_azan">Adhan</string>
+    <string name="sound_alarm">Phone default alarm sound</string>
+    <string name="volume">Volume</string>
+    <string name="volume_note">Relative to the phone alarm volume. If it is still quiet or silent, turn up the phone alarm volume.</string>
+    <string name="preview">▶ Listen</string>
+    <string name="preview_stop">■ Stop</string>
+    <string name="stop_azan">Stop adhan</string>
+    <string name="subuh_switch">Special Fajr adhan</string>
+    <string name="subuh_desc">Fajr uses the adhan with \"Ash-shalātu khairum minan naum\". Muezzin: %1$s</string>
+    <string name="preview_subuh">▶ Listen to Fajr adhan</string>
+    <string name="test_notif_title">Adhan sound test</string>
+    <string name="test_notif_text">This is only a test. The real adhan plays automatically at prayer time.</string>
+
+    <string name="zikir_title">Dhikr &amp; Tasbih</string>
+    <string name="vibrate_switch">Vibrate while counting</string>
+    <string name="vibrate_desc">Short vibration on each tap, long vibration when the count is reached</string>
+    <string name="tasbih_title">Digital tasbih</string>
+    <string name="tasbih_hint">Tap the green pad • long vibration every %1$d</string>
+    <string name="tasbih_hint_visual">Tap the green pad • the pad flashes every %1$d</string>
+    <string name="vibrate_unavailable">This device has no vibration. Counts are shown with animation.</string>
+    <string name="tasbih_target">🎯 Target %1$d</string>
+    <string name="tasbih_target_title">Long vibration every…</string>
+    <string name="tasbih_target_custom">Other number…</string>
+    <string name="tasbih_target_input">Enter a number (1–9999)</string>
+    <string name="tasbih_fullscreen">⛶ Full screen</string>
+    <string name="tasbih_exit_fullscreen">Exit full screen</string>
+    <string name="tasbih_fs_hint">Tap anywhere to count</string>
+    <string name="tasbih_fs_target">of %1$d</string>
+    <string name="tasbih_rounds">%1$d round(s) done (×%2$d)</string>
+    <string name="tap_to_count">Tap to count</string>
+    <string name="reset">Reset</string>
+    <string name="zikir_header">Dhikr after prayer</string>
+    <string name="zikir_reset_all">Restart</string>
+    <string name="zikir_hint">Tap a card to count each recitation</string>
+    <string name="zikir_log">✓ You have done your dhikr after %1$s</string>
+    <string name="zikir_info_desc">Hadith reference</string>
+    <string name="zikir_info_close">Close</string>
+    <string name="z_salam_info"><b>1. Hadith evidence</b>\nThis supplication is narrated from the companion Thawban radhiyallahu \'anhu:\n\n<big>كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا انْصَرَفَ مِنْ صَلَاتِهِ اسْتَغْفَرَ ثَلَاثًا وَقَالَ: «اللهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ»</big>\n\nMeaning: \"Whenever the Messenger of Allah (peace be upon him) finished his prayer (turned after the salam), he would seek forgiveness three times and then say: \'Allahumma antas-salam wa minkas-salam tabarakta dzal jalali wal ikram\'.\"\n\n<b>2. Source &amp; authenticity</b>\n• <b>Narrator:</b> This hadith is narrated by Imam Muslim in his Sahih (Kitab Al-Masajid wa Mawadi\' As-Salah, Chapter Istihbab Adz-Dzikri Ba\'da As-Salah).\n• <b>Hadith number:</b> Muslim No. 591 (No. 135 in the digital edition).\n• <b>Other narrations:</b> Also narrated by Abu Dawud (No. 1512), At-Tirmidhi (No. 300), An-Nasa\'i (No. 1337), and Ibn Majah (No. 928).\n• <b>Grade:</b> Sahih. As it is found in Sahih Muslim, the majority of scholars agree that this hadith is fully authentic and an accepted sunnah (maqbulah) that is highly recommended after every obligatory prayer.</string>
+    <string name="z_istighfar_info"><b>1. Hadith evidence</b>\nFrom the practice of the Prophet Muhammad (peace be upon him), narrated by the companion Thawban radhiyallahu \'anhu:\n\n<big>كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا انْصَرَفَ مِنْ صَلَاتِهِ اسْتَغْفَرَ ثَلَاثًا وَقَالَ: «اللهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ...»</big>\n\nMeaning: \"Whenever the Messenger of Allah (peace be upon him) finished his prayer (after the salam), he would seek forgiveness three times and then say: \'Allahumma antas-salam wa minkas-salam...\'.\"\nThe narrator, Al-Walid, asked Imam Al-Awza\'i how to seek forgiveness, and he answered: \"By saying: \'Astaghfirullah, Astaghfirullah\'.\"\n\n<b>2. Source &amp; authenticity</b>\n• <b>Narrator:</b> Narrated by Imam Muslim in Sahih Muslim (Kitab Al-Masajid wa Mawadi\' As-Salah, Chapter Istihbab Adz-Dzikri Ba\'da As-Salah).\n• <b>Hadith number:</b> Muslim No. 591.\n• <b>Other narrations:</b> Also narrated by Abu Dawud (No. 1512), At-Tirmidhi (No. 300), An-Nasa\'i (No. 1337), and Ibn Majah (No. 928).\n• <b>Grade:</b> Sahih, as it is found in Sahih Muslim. It is recommended to recite it 3 times right after the salam of an obligatory prayer.</string>
+    <string name="z_kursi_info"><b>1. Evidence and virtue of reciting it after prayer</b>\nThe recommendation to recite Ayat al-Kursi after every obligatory prayer comes from the companion Abu Umamah Al-Bahili radhiyallahu \'anhu, who reported that the Messenger of Allah (peace be upon him) said:\n\n<big>مَنْ قَرَأَ آيَةَ الكُرْسِيِّ فِي دُبُرِ كُلِّ صَلاَةٍ مَكْتُوْبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُوْلِ الجَنَّةِ إِلاَّ أَنْ يَمُوْتَ</big>\n\nMeaning: \"Whoever recites Ayat al-Kursi after every obligatory prayer, nothing prevents him from entering Paradise except death.\"\n\n<b>2. Source &amp; authenticity</b>\n• <b>Narrator:</b> Narrated by Imam An-Nasa\'i in \'Amal al-Yawm wal-Laylah (No. 100) and Imam At-Tabarani in Al-Mu\'jam Al-Kabir (8/134).\n• <b>Grade:</b> Sahih.\n    ◦ Graded sahih by Imam Ibn Hibban (as mentioned by Al-Mundhiri).\n    ◦ Also graded sahih by Imam Al-Mundhiri in At-Targhib wat-Tarhib.\n    ◦ Shaykh Al-Albani graded it sahih in Sahih Al-Jami’ (No. 6464) and Silsilah Al-Ahadith As-Sahihah (No. 972).\n\nBesides its virtue after obligatory prayers, Ayat al-Kursi is a verse of the Qur\'an (the Word of Allah) of supreme greatness, and it is also recommended as part of the morning and evening dhikr and before sleeping.</string>
+    <string name="z_tsbh_info"><b>1. Hadith evidence</b>\nThis series of dhikr is based on an authentic hadith from the companion Abu Hurairah radhiyallahu \'anhu, who reported that the Messenger of Allah (peace be upon him) said:\n\n<big>مَنْ سَبَّحَ اللهَ فِي دُبُرِ كُلِّ صَلَاةٍ ثَلَاثًا وَثَلَاثِينَ، وَحَمِدَ اللهَ ثَلَاثًا وَثَلَاثِينَ، وَكَبَّرَ اللهَ ثَلَاثًا وَثَلَاثِينَ، فَتِلْكَ تِسْعَةٌ وَتِسْعُونَ، وَقَالَ تَمَامَ الْمِائَةِ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ</big>\n\nMeaning: \"Whoever glorifies Allah (Subhanallah) after every prayer 33 times, praises Allah (Alhamdulillah) 33 times, and magnifies Allah (Allahu akbar) 33 times, making 99, and completes the hundred by saying: \'Laa ilaaha illallahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa \'ala kulli syai-in qadiir\', his sins will be forgiven even if they are like the foam of the sea.\"\n\n<b>2. Source &amp; authenticity</b>\n• <b>Main narrator:</b> Narrated by Imam Muslim in Sahih Muslim (Kitab Al-Masajid wa Mawadi\' As-Salah, Chapter Istihbab Adz-Dzikri Ba\'da As-Salah, No. 597).\n• <b>Other narrations:</b> A similar form is also narrated by Imam Al-Bukhari (No. 843) and Imam Muslim (No. 595) through Abu Hurairah, in the story of the poor Muhajirin whom the Prophet (peace be upon him) taught this dhikr.\n• <b>Grade:</b> Sahih. The practice of 33x tasbih, 33x tahmid, and 33x takbir after obligatory prayers is absolutely authentic and agreed upon by the scholars (muttafaq \'alaih in its basic narration).</string>
+    <string name="zikir_reset_one">↺ Restart</string>
+    <string name="zikir_reset_one_desc">Restart this dhikr count</string>
+
+    <string name="z_istighfar_t">Istighfar</string>
+    <string name="z_istighfar_a">I seek forgiveness from Allah.</string>
+    <string name="z_salam_t">Prayer for peace</string>
+    <string name="z_salam_a">O Allah, You are As-Salām and from You comes peace. Blessed are You, O Owner of majesty and honour.</string>
+    <string name="z_kursi_t">Ayat al-Kursi</string>
+    <string name="z_kursi_a">Qur\'an, Al-Baqarah 2:255</string>
+    <string name="z_tasbih_t">Tasbih</string>
+    <string name="z_tasbih_a">Glory be to Allah.</string>
+    <string name="z_tahmid_t">Tahmid</string>
+    <string name="z_tahmid_a">All praise is due to Allah.</string>
+    <string name="z_takbir_t">Takbir</string>
+    <string name="z_takbir_a">Allah is the Greatest.</string>
+    <string name="z_tahlil_t">Tahlil (completing 100)</string>
+    <string name="z_tahlil_a">There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He is capable of all things.</string>
+
+    <string name="guide_button">Adhan not playing? See the guide</string>
+    <string name="guide_title">Never miss the adhan</string>
+    <string name="guide_device">Your phone: %1$s %2$s • Android %3$s</string>
+    <string name="guide_intro">Many phones stop apps in the background to save battery, so the adhan does not play when the app is minimized or closed. Follow these steps once.</string>
+    <string name="guide_status_ok">✓ Done</string>
+    <string name="guide_status_todo">⚠ Not yet</string>
+    <string name="guide_open_setting">Open settings</string>
+    <string name="guide_open_app_info">Open app info</string>
+    <string name="guide_exact_title">1. Allow alarms &amp; reminders</string>
+    <string name="guide_exact_desc">Turn on \"Allow setting alarms and reminders\" so the adhan plays on time.</string>
+    <string name="guide_battery_title">2. Unrestricted battery</string>
+    <string name="guide_battery_transsion">In app info, open Battery (or Battery usage) and choose \"Unrestricted\" / \"Allow background activity\". If you have Phone Master or Power Marathon, make sure Prayer Times is not restricted there.</string>
+    <string name="guide_battery_xiaomi">In app info, open Battery saver and choose \"No restrictions\".</string>
+    <string name="guide_battery_oppo">In app info, open Battery usage and enable \"Allow background activity\" and \"Allow auto launch\".</string>
+    <string name="guide_battery_vivo">In app info, open Battery and choose \"Allow high background power consumption\".</string>
+    <string name="guide_battery_samsung">In app info, open Battery and choose \"Unrestricted\". Make sure Prayer Times is not in the \"Sleeping apps\" list.</string>
+    <string name="guide_battery_other">In app info, open Battery and choose \"Unrestricted\" or \"Don\'t optimize\".</string>
+    <string name="guide_autostart_title">3. Allow auto-start</string>
+    <string name="guide_autostart_transsion">Open Auto-start management and enable Prayer Times. If the button below does not open it, search for \"auto-start\" in your phone Settings or in Phone Master.</string>
+    <string name="guide_autostart_xiaomi">Open Autostart (Security → Permissions → Autostart) and enable Prayer Times.</string>
+    <string name="guide_autostart_oppo">Open Auto launch / Startup apps and enable Prayer Times.</string>
+    <string name="guide_autostart_vivo">Open Background auto-start (i Manager) and enable Prayer Times.</string>
+    <string name="guide_autostart_other">If your phone has an \"Auto-start\" setting, enable it for Prayer Times. Otherwise you can skip this step.</string>
+    <string name="guide_lock_title">4. Lock in recent apps</string>
+    <string name="guide_lock_desc">Open recent apps (square button / swipe up from the bottom), then long-press or swipe down on the Prayer Times card and tap the lock icon 🔒 so it is not closed by \"Clear all\".</string>
+    <string name="guide_test_title">5. Test</string>
+    <string name="guide_test_alarm">⏰ Test alarm in 1 minute (then lock screen)</string>
+    <string name="guide_test_alarm_started">Test alarm set for 1 minute from now. Lock your screen or close the app now, then wait for the test adhan.</string>
+    <string name="guide_test_waiting">Waiting for test alarm at %1$s…</string>
+    <string name="guide_test_ok">✓ Test alarm at %1$s played on time.</string>
+    <string name="guide_test_late">⚠ Test alarm at %1$s was %2$d seconds late. Check battery and auto-start settings.</string>
+    <string name="guide_test_missed">✗ Test alarm at %1$s did not play. Your phone restricts background apps; follow the steps above and try again.</string>
+    <string name="guide_test_desc">Tap the button below, then go to your home screen. The adhan should keep playing. Then wait for the next prayer and check \"Last adhan\" in Settings.</string>
+    <string name="guide_note">Note: if the app is force-stopped, Android does not allow the adhan to play until the app is opened again. Open Prayer Times once to re-activate the schedule. Menu names may differ slightly between phones.</string>
+
+    <string name="reminder_hint">Tap a prayer to set reminders</string>
+    <string name="reminder_dialog_title">Adhan reminder alarm</string>
+    <string name="reminder_on_time">On time</string>
+    <string name="reminder_before">-%1$d min</string>
+    <string name="reminder_dialog_note">On time = adhan sound. Earlier reminders use the normal notification sound.</string>
+    <string name="reminder_master_off">Adhan notification &amp; sound is turned off on the main screen, so these reminders will not play yet.</string>
+    <string name="reminder_channel">Reminders before prayer time</string>
+    <string name="reminder_channel_desc">Reminder 5, 10, or 15 minutes before prayer time</string>
+    <string name="reminder_title">%1$s in %2$d minutes</string>
+    <string name="reminder_text">%1$s time starts at %2$s %3$s</string>
+
+    <string name="theme_title">Theme</string>
+    <string name="theme_toggle">Switch light/dark theme</string>
+    <string name="theme_default">Default (light by day, dark after Maghrib)</string>
+    <string name="theme_system">System (follow phone theme)</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="about_title">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">Prayer times, adhan, and dhikr.\nMade in Palu, Central Sulawesi.</string>
+    <string name="about_support_title">Support this app</string>
+    <string name="about_support_desc">This app is free. You can help by rating it, sharing it, or sending feedback.</string>
+    <string name="about_rate">⭐  Rate on Play Store</string>
+    <string name="about_share">📤  Share the app</string>
+    <string name="about_share_text">Try Prayer Times: prayer schedule, adhan, qibla, and dhikr. Lightweight and works offline. %1$s</string>
+    <string name="about_feedback">✉️  Send feedback</string>
+    <string name="about_feedback_subject">Prayer Times feedback %1$s</string>
+    <string name="about_privacy">🔒  Privacy policy</string>
+    <string name="about_credits">© 2026 Sandy Mind\nFajr adhan: %1$s\nPrayer time calculation: Indonesian Ministry of Religious Affairs criteria • Region data: Wikidata</string>
+
+    <string name="boot_missed_title">Adhan schedule was inactive</string>
+    <string name="boot_missed_desc">Your phone was restarted, but the adhan schedule did not turn back on automatically until this app was opened. Any adhan during that time did not play.\n\nTurn on \"Auto-start\" and unrestricted battery so the adhan keeps playing after your phone turns off or restarts.</string>
+
+    <string name="widget_description">Next prayer, countdown, and today\'s 5 prayer times</string>
+    <string name="guide_widget_title">⭐ Add the home screen widget</string>
+    <string name="guide_widget_desc">The widget shows the next prayer and today\'s schedule, and helps the adhan keep playing on phones that restrict background apps.</string>
+    <string name="guide_widget_desc_transsion">On Infinix/Tecno phones the system freezes closed apps, so the adhan can be held back. The widget helps while the screen is on, but with the screen off the adhan may be delayed until the screen is turned on. Use \"Test alarm in 1 minute\" below to check your phone.</string>
+    <string name="guide_widget_button">Add widget</string>
+    <string name="guide_widget_manual">Long-press an empty area of your home screen → Widgets → find \"Prayer Times\" → drag it to the home screen.</string>
+    <string name="diag_widget_ok">✓ Widget: added</string>
+    <string name="diag_widget_missing">• Widget: not added (recommended)</string>
+
+    <string name="zikir_short">Dhikr</string>
+    <string name="qibla_short">Qibla</string>
+    <string name="mosque_short">Mosques</string>
+
+    <string name="location_use_mine">📍 Use my location (automatic)</string>
+    <string name="location_use_mine_active">📍 Automatic location on • %1$s (tap to refresh)</string>
+    <string name="location_offer_title">Use automatic location?</string>
+    <string name="location_offer_desc">Prayer times are currently for %1$s. Allow location so prayer times and qibla match where you are, and adjust automatically when you travel.\n\nYour location is processed only on your phone and never sent anywhere.</string>
+    <string name="location_use">Use location</string>
+    <string name="location_searching">Finding your location…</string>
+    <string name="location_set">Location: %1$s</string>
+    <string name="location_failed">Location not found. Try again outdoors, or pick a regency/city from the list.</string>
+    <string name="location_outside">You are outside Indonesia. Please pick a regency/city from the list.</string>
+    <string name="location_denied">Location permission denied. You can still pick a regency/city from the list.</string>
+    <string name="location_off_title">Location is off</string>
+    <string name="location_off_desc">Turn on location (GPS) so the app can find where you are.</string>
+
+    <string name="qibla_title">Qibla Direction</string>
+    <string name="qibla_bearing">Qibla %1$s° from north • %2$s km to Makkah</string>
+    <string name="qibla_aligned">✓ Facing the qibla</string>
+    <string name="qibla_turn_right">Turn right %1$d°</string>
+    <string name="qibla_turn_left">Turn left %1$d°</string>
+    <string name="qibla_calibrate_title">Compass needs calibration</string>
+    <string name="qibla_calibrate_desc">Move your phone in a figure-8 a few times, and keep it away from metal, magnets, or magnetic cases.</string>
+    <string name="qibla_no_sensor_title">This phone has no compass sensor</string>
+    <string name="qibla_no_sensor_desc">Use the angle above with a regular compass: the qibla is measured clockwise from north.</string>
+    <string name="qibla_no_sensor_short">Qibla %1$s° from north</string>
+    <string name="qibla_tips">Tip: hold your phone flat and away from metal and electronics. The qibla angle is calculated from your location; the phone compass may be off by a few degrees.</string>
+    <string name="compass_n">N</string>
+    <string name="compass_e">E</string>
+    <string name="compass_s">S</string>
+    <string name="compass_w">W</string>
+    <!-- Time corrections & Hijri date (1.4.8) -->
+    <string name="correction_section">Time correction</string>
+    <string name="correction_row">Match your local mosque</string>
+    <string name="correction_edit">Adjust</string>
+    <string name="correction_none">No correction (Kemenag method)</string>
+    <string name="correction_dialog_title">Prayer time correction</string>
+    <string name="correction_dialog_note">Add or subtract minutes so the schedule matches the mosque near you. Imsak follows the Fajr correction.</string>
+    <string name="correction_hijri">Hijri date</string>
+    <string name="correction_minutes">%1$+d min</string>
+    <string name="correction_days">%1$+d day</string>
+    <string name="correction_decrease">Decrease</string>
+    <string name="correction_increase">Increase</string>
+    <string name="correction_reset">Reset all</string>
+    <string name="hijri_date">%1$d %2$s %3$d AH</string>
+    <string-array name="hijri_months">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabi\' al-Awwal</item>
+        <item>Rabi\' al-Thani</item>
+        <item>Jumada al-Ula</item>
+        <item>Jumada al-Akhirah</item>
+        <item>Rajab</item>
+        <item>Sha\'ban</item>
+        <item>Ramadan</item>
+        <item>Shawwal</item>
+        <item>Dhu al-Qa\'dah</item>
+        <item>Dhu al-Hijjah</item>
+    </string-array>
+</resources>

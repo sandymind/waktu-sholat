@@ -1,0 +1,23 @@
+<resources>
+    <!-- Tema gelap: dipakai saat malam (pilihan Default), saat HP gelap (System), atau pilihan Dark -->
+    <color name="green_dark">#0A3A26</color>
+    <color name="green">#23A36B</color>
+    <color name="green_light">#1D3A2D</color>
+    <color name="bg">#0E1411</color>
+    <color name="card">#18211C</color>
+    <color name="accent_text">#6BD4A0</color>
+    <color name="text">#E4EDE8</color>
+    <color name="text_muted">#9DAEA5</color>
+    <color name="warning_bg">#35290D</color>
+    <color name="warning_border">#8C6A1C</color>
+    <color name="warning_text">#F3D38A</color>
+    <color name="chip_pressed">#24463A</color>
+
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/green</item>
+        <item name="android:colorPrimaryDark">@color/green_dark</item>
+        <item name="android:colorAccent">@color/green</item>
+        <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="android:windowBackground">@color/green_dark</item>
+    </style>
+</resources>

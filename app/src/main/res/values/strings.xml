@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Indonesia (bawaan). Terjemahan: values-en (English), values-b+lew (Kaili). -->
+<!-- MissingTranslation diabaikan: terjemahan yang belum ada otomatis memakai Bahasa Indonesia -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">Waktu Sholat</string>
+    <string name="back">Kembali</string>
+
+    <!-- Layar utama -->
+    <string name="city_zone" translatable="false">%1$s • %2$s</string>
+    <string name="next_prayer">Menuju %1$s • %2$s</string>
+    <string name="azan_switch">Notifikasi &amp; suara azan</string>
+    <string name="azan_test">Tes suara azan</string>
+    <string name="countdown_switch">Tampilkan hitung mundur di notifikasi</string>
+    <string name="countdown_channel">Hitung mundur waktu sholat</string>
+    <string name="mosque_nearby">Masjid terdekat</string>
+    <string name="mosque_query">masjid</string>
+    <string name="exact_alarm_title">Izinkan alarm tepat waktu</string>
+    <string name="exact_alarm_desc">Tanpa izin ini, Android bisa menunda azan beberapa menit dari waktu sholat.</string>
+    <string name="exact_alarm_button">Buka pengaturan</string>
+    <string name="exact_alarm_dialog">Agar azan berbunyi tepat pada waktunya, izinkan \"Alarm &amp; pengingat\" untuk aplikasi ini.\n\nTanpa izin ini, Android dapat menunda azan beberapa menit, terutama saat HP tidak dipakai.</string>
+    <string name="exact_alarm_allow">Izinkan</string>
+    <string name="later">Nanti</string>
+    <string name="diag_exact_ok">✓ Alarm tepat waktu: diizinkan</string>
+    <string name="diag_exact_missing">⚠ Alarm tepat waktu: belum diizinkan (azan bisa terlambat)</string>
+    <string name="diag_last">Azan terakhir: %1$s, jadwal %2$s, berbunyi %3$s %4$s</string>
+    <string name="diag_on_time">(tepat waktu)</string>
+    <string name="diag_late">(terlambat %1$d menit)</string>
+    <string name="diag_last_none">Azan terakhir: belum ada</string>
+    <string name="diag_battery_ok">✓ Baterai: tanpa batasan</string>
+    <string name="diag_battery_missing">⚠ Baterai: dibatasi (azan bisa tidak berbunyi saat aplikasi ditutup)</string>
+    <string name="guide_offer">HP %1$s sering mematikan aplikasi di latar belakang, sehingga azan bisa tidak berbunyi saat aplikasi ditutup.\n\nAtur sekali saja agar azan selalu berbunyi.</string>
+    <string name="guide_offer_yes">Lihat panduan</string>
+    <string name="footer_method">Metode Kemenag RI • Subuh 20° • Isya 18° • Ihtiyat 2 menit\nGeser notifikasi untuk menghentikan azan</string>
+
+    <!-- Nama waktu sholat -->
+    <string name="prayer_imsak">Imsak</string>
+    <string name="prayer_subuh">Subuh</string>
+    <string name="prayer_terbit">Terbit</string>
+    <string name="prayer_dzuhur">Dzuhur</string>
+    <string name="prayer_ashar">Ashar</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isya">Isya</string>
+
+    <!-- Notifikasi -->
+    <string name="channel_name">Azan</string>
+    <string name="channel_desc">Notifikasi masuk waktu sholat dengan suara azan</string>
+    <string name="notif_title">Waktu %1$s (%2$s %3$s)</string>
+    <string name="notif_text">Telah masuk waktu sholat %1$s untuk wilayah %2$s dan sekitarnya.</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="language">Bahasa</string>
+    <string name="location">Lokasi jadwal sholat</string>
+    <string name="location_note">Jadwal dan notifikasi azan otomatis mengikuti lokasi yang dipilih.</string>
+    <string name="search_city">Cari kabupaten, kota, atau provinsi…</string>
+    <string name="search_empty">Tidak ditemukan. Coba nama kabupaten, kota, atau provinsi lain.</string>
+    <string name="change_location">Ganti</string>
+    <string name="sound_section">Suara azan</string>
+    <string name="sound_azan">Suara azan</string>
+    <string name="sound_alarm">Suara alarm bawaan HP</string>
+    <string name="volume">Volume</string>
+    <string name="volume_note">Mengikuti volume alarm HP. Jika tetap pelan atau tidak terdengar, naikkan volume alarm HP.</string>
+    <string name="preview">▶ Dengarkan</string>
+    <string name="preview_stop">■ Berhenti</string>
+    <string name="stop_azan">Hentikan azan</string>
+    <!-- Nama muazin rekaman azan Subuh (res/raw/azan_subuh.mp3), ditampilkan sebagai penghormatan -->
+    <string name="muazin_subuh" translatable="false">Mansour Zahrani</string>
+    <string name="subuh_switch">Azan Subuh khusus</string>
+    <string name="subuh_desc">Waktu Subuh memakai azan dengan \"Ash-shalātu khairum minan naum\". Muazin: %1$s</string>
+    <string name="preview_subuh">▶ Dengarkan azan Subuh</string>
+    <string name="test_notif_title">Tes suara azan</string>
+    <string name="test_notif_text">Ini hanya percobaan. Azan sungguhan berbunyi otomatis saat masuk waktu sholat.</string>
+
+    <!-- Zikir & Tasbih -->
+    <string name="zikir_title">Zikir &amp; Tasbih</string>
+    <string name="vibrate_switch">Getar saat menghitung</string>
+    <string name="vibrate_desc">Getar singkat tiap ketukan, getar panjang saat hitungan tercapai</string>
+    <string name="tasbih_title">Tasbih digital</string>
+    <string name="tasbih_hint">Ketuk kotak hijau • getar panjang tiap %1$d</string>
+    <string name="tasbih_hint_visual">Ketuk kotak hijau • kotak berkedip tiap %1$d</string>
+    <string name="vibrate_unavailable">Perangkat ini tidak memiliki getar. Hitungan ditandai dengan animasi.</string>
+    <string name="tasbih_target">🎯 Target %1$d</string>
+    <string name="tasbih_target_title">Getar panjang setiap hitungan ke…</string>
+    <string name="tasbih_target_custom">Angka lain…</string>
+    <string name="tasbih_target_input">Masukkan angka (1–9999)</string>
+    <string name="tasbih_fullscreen">⛶ Layar penuh</string>
+    <string name="tasbih_exit_fullscreen">Keluar dari layar penuh</string>
+    <string name="tasbih_fs_hint">Ketuk di mana saja untuk menghitung</string>
+    <string name="tasbih_fs_target">dari %1$d</string>
+    <string name="tasbih_rounds">%1$d putaran selesai (×%2$d)</string>
+    <string name="tap_to_count">Ketuk untuk menghitung</string>
+    <string name="reset">Reset</string>
+    <string name="zikir_header">Zikir setelah sholat</string>
+    <string name="zikir_reset_all">Ulangi</string>
+    <string name="zikir_hint">Ketuk kartu untuk menghitung bacaan</string>
+    <string name="zikir_log">✓ Anda sudah berzikir di waktu %1$s</string>
+    <string name="zikir_info_desc">Informasi dalil</string>
+    <string name="zikir_info_close">Tutup</string>
+    <string name="z_salam_info"><b>1. Dalil Hadis</b>\nDoa ini diriwayatkan dari sahabat Tsauban radhiyallahu \'anhu:\n\n<big>كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا انْصَرَفَ مِنْ صَلَاتِهِ اسْتَغْفَرَ ثَلَاثًا وَقَالَ: «اللهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ»</big>\n\nArtinya: \"Rasulullah SAW apabila selesai dari salatnya (berpaling setelah salam), beliau beristighfar tiga kali lalu membaca: \'Allahumma antas-salam wa minkas-salam tabarakta dzal jalali wal ikram\'.\"\n\n<b>2. Sumber Diriwayatkan &amp; Derajat Kesahihan</b>\n• <b>Periwayat:</b> Hadis ini diriwayatkan oleh Imam Muslim dalam kitab Sahih-nya (Kitab Al-Masajid wa Mawadi\' As-Salah, Bab Istihbab Adz-Dzikri Ba\'da As-Salah).\n• <b>Nomor Hadis:</b> HR. Muslim No. 591 (No. 135 Adaptasi Digital).\n• <b>Riwayat Lain:</b> Juga diriwayatkan oleh Abu Dawud (No. 1512), At-Tirmidzi (No. 300), An-Nasa\'i (No. 1337), dan Ibn Majah (No. 928).\n• <b>Derajat Hadis:</b> Sahih. Karena terdapat di dalam Sahih Muslim, mayoritas ulama sepakat bahwa hadis ini sepenuhnya sahih dan merupakan sunnah maqbulah (diterima) yang sangat dianjurkan untuk diamalkan setiap selesai salat fardu.</string>
+    <string name="z_istighfar_info"><b>1. Dalil Hadis</b>\nBerasal dari perbuatan Nabi Muhammad SAW yang diriwayatkan oleh sahabat Tsauban radhiyallahu \'anhu:\n\n<big>كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا انْصَرَفَ مِنْ صَلَاتِهِ اسْتَغْفَرَ ثَلَاثًا وَقَالَ: «اللهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ...»</big>\n\nArtinya: \"Rasulullah SAW apabila selesai dari salatnya (setelah salam), beliau membaca istighfar tiga kali lalu mengucapkan: \'Allahumma antas-salam wa minkas-salam...\'.\"\nPerawi hadis, Al-Walid, bertanya kepada Imam Al-Auza\'i bagaimana cara beristighfar, lalu beliau menjawab: \"Membaca: \'Astaghfirullah, Astaghfirullah\'.\"\n\n<b>2. Sumber Diriwayatkan &amp; Derajat Kesahihan</b>\n• <b>Periwayat:</b> Diriwayatkan oleh Imam Muslim dalam kitab Sahih Muslim (Kitab Al-Masajid wa Mawadi\' As-Salah, Bab Istihbab Adz-Dzikri Ba\'da As-Salah).\n• <b>Nomor Hadis:</b> HR. Muslim No. 591.\n• <b>Riwayat Lain:</b> Juga diriwayatkan oleh Abu Dawud (No. 1512), At-Tirmidzi (No. 300), An-Nasa\'i (No. 1337), dan Ibn Majah (No. 928).\n• <b>Derajat Hadis:</b> Sahih, karena terdapat di dalam Sahih Muslim. Dianjurkan dibaca sebanyak 3 kali segera setelah salam dalam salat fardu.</string>
+    <string name="z_kursi_info"><b>1. Dalil dan Keutamaan Membacanya Setelah Salat</b>\nDalil anjuran membaca Ayat Kursi setiap selesai salat fardu berasal dari sahabat Abu Umamah Al-Bahili radhiyallahu \'anhu, di mana Rasulullah SAW bersabda:\n\n<big>مَنْ قَرَأَ آيَةَ الكُرْسِيِّ فِي دُبُرِ كُلِّ صَلاَةٍ مَكْتُوْبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُوْلِ الجَنَّةِ إِلاَّ أَنْ يَمُوْتَ</big>\n\nArtinya: \"Barangsiapa yang membaca Ayat Kursi setiap selesai salat fardu, tidak ada yang menghalanginya masuk surga melainkan kematian.\"\n\n<b>2. Sumber Diriwayatkan &amp; Derajat Kesahihan</b>\n• <b>Periwayat:</b> Diriwayatkan oleh Imam An-Nasa\'i dalam kitab \'Amalul Yaum wal Lailah (No. 100) dan Imam Ath-Thabrani dalam Al-Mu\'jam Al-Kabir (8/134).\n• <b>Derajat Hadis:</b> Sahih.\n    ◦ Hadis ini dinilai sahih oleh Imam Ibn Hibban (disebutkan oleh Al-Mundziri).\n    ◦ Dinilai sahih pula oleh Imam Al-Mundziri dalam At-Targhib wat Tarhib.\n    ◦ Syekh Al-Albani menilainya Sahih dalam Sahih Al-Jami’ (No. 6464) dan Silsilah Al-Ahadits Ash-Shahihah (No. 972).\n\nSelain keutamaan setelah salat fardu, Ayat Kursi merupakan ayat yang berdiri sendiri dalam Al-Qur\'an (Kalamullah/Firman Allah) yang keagungannya mutlak dan dianjurkan pula dibaca sebagai zikir pagi-petang serta sebelum tidur.</string>
+    <string name="z_tsbh_info"><b>1. Dalil Hadis</b>\nRangkaian zikir ini didasarkan pada hadis sahih dari sahabat Abu Hurairah radhiyallahu \'anhu, di mana Rasulullah SAW bersabda:\n\n<big>مَنْ سَبَّحَ اللهَ فِي دُبُرِ كُلِّ صَلَاةٍ ثَلَاثًا وَثَلَاثِينَ، وَحَمِدَ اللهَ ثَلَاثًا وَثَلَاثِينَ، وَكَبَّرَ اللهَ ثَلَاثًا وَثَلَاثِينَ، فَتِلْكَ تِسْعَةٌ وَتِسْعُونَ، وَقَالَ تَمَامَ الْمِائَةِ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ</big>\n\nArtinya: \"Barangsiapa yang bertasbih (Subhanallah) di setiap akhir salat sebanyak 33 kali, bertahmid (Alhamdulillah) 33 kali, dan bertakbir (Allahu akbar) 33 kali, sehingga jumlahnya 99 kali, lalu menggenapkannya menjadi 100 dengan membaca: \'Laa ilaaha illallahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa \'ala kulli syai-in qadiir\', maka diampuni kesalahan-kesalahannya walaupun sebanyak buih di lautan.\"\n\n<b>2. Sumber Diriwayatkan &amp; Derajat Kesahihan</b>\n• <b>Periwayat Utama:</b> Diriwayatkan oleh Imam Muslim dalam Sahih Muslim (Kitab Al-Masajid wa Mawadi\' As-Salah, Bab Istihbab Adz-Dzikri Ba\'da As-Salah, No. 597).\n• <b>Periwayat Lain:</b> Format serupa juga diriwayatkan oleh Imam Al-Bukhari (No. 843) dan Imam Muslim (No. 595) melalui jalur sahabat Abu Hurairah r.a. tentang kisah kaum fakir Muhajirin yang diajarkan zikir ini oleh Nabi SAW.\n• <b>Derajat Hadis:</b> Sahih. Amalan zikir 33x tasbih, 33x tahmid, dan 33x takbir setelah salat fardu ini berderajat sahih mutlak dan disepakati oleh para ulama (muttafaq \'alaih secara dasar riwayatnya).</string>
+    <string name="zikir_reset_one">↺ Ulangi</string>
+    <string name="zikir_reset_one_desc">Ulangi hitungan zikir ini</string>
+    <string name="zikir_done" translatable="false">✓ %1$dx</string>
+
+    <string name="z_istighfar_t">Istighfar</string>
+    <string name="z_istighfar_a">Aku memohon ampun kepada Allah.</string>
+    <string name="z_salam_t">Doa keselamatan</string>
+    <string name="z_salam_a">Ya Allah, Engkaulah As-Salām dan dari-Mu keselamatan. Maha Berkah Engkau, wahai Pemilik keagungan dan kemuliaan.</string>
+    <string name="z_kursi_t">Ayat Kursi</string>
+    <string name="z_kursi_a">QS. Al-Baqarah: 255</string>
+    <string name="z_tasbih_t">Tasbih</string>
+    <string name="z_tasbih_a">Maha Suci Allah.</string>
+    <string name="z_tahmid_t">Tahmid</string>
+    <string name="z_tahmid_a">Segala puji bagi Allah.</string>
+    <string name="z_takbir_t">Takbir</string>
+    <string name="z_takbir_a">Allah Maha Besar.</string>
+    <string name="z_tahlil_t">Tahlil (penyempurna 100)</string>
+    <string name="z_tahlil_a">Tiada Tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Maha Kuasa atas segala sesuatu.</string>
+
+    <!-- Panduan agar azan tidak terlewat -->
+    <string name="guide_button">Azan tidak berbunyi? Lihat panduan</string>
+    <string name="guide_title">Agar azan tidak terlewat</string>
+    <string name="guide_device">HP Anda: %1$s %2$s • Android %3$s</string>
+    <string name="guide_intro">Banyak HP mematikan aplikasi di latar belakang untuk menghemat baterai, sehingga azan tidak berbunyi saat aplikasi di-minimize atau ditutup. Ikuti langkah berikut sekali saja.</string>
+    <string name="guide_status_ok">✓ Sudah</string>
+    <string name="guide_status_todo">⚠ Belum</string>
+    <string name="guide_open_setting">Buka pengaturan</string>
+    <string name="guide_open_app_info">Buka info aplikasi</string>
+    <string name="guide_exact_title">1. Izinkan alarm &amp; pengingat</string>
+    <string name="guide_exact_desc">Aktifkan \"Izinkan penyetelan alarm dan pengingat\" agar azan berbunyi tepat waktu.</string>
+    <string name="guide_battery_title">2. Baterai tanpa batasan</string>
+    <string name="guide_battery_transsion">Di info aplikasi, buka Baterai (atau Penggunaan baterai), lalu pilih \"Tidak dibatasi\" / \"Izinkan aktivitas latar belakang\". Jika ada Phone Master atau Power Marathon, pastikan Waktu Sholat tidak dibatasi di sana.</string>
+    <string name="guide_battery_xiaomi">Di info aplikasi, buka Penghemat baterai lalu pilih \"Tanpa batasan\".</string>
+    <string name="guide_battery_oppo">Di info aplikasi, buka Penggunaan baterai lalu aktifkan \"Izinkan aktivitas latar belakang\" dan \"Izinkan mulai otomatis\".</string>
+    <string name="guide_battery_vivo">Di info aplikasi, buka Baterai lalu pilih \"Izinkan konsumsi daya tinggi di latar belakang\".</string>
+    <string name="guide_battery_samsung">Di info aplikasi, buka Baterai lalu pilih \"Tidak dibatasi\". Pastikan Waktu Sholat tidak masuk daftar \"Aplikasi tidur\".</string>
+    <string name="guide_battery_other">Di info aplikasi, buka Baterai lalu pilih \"Tidak dibatasi\" atau \"Jangan optimalkan\".</string>
+    <string name="guide_autostart_title">3. Izinkan mulai otomatis</string>
+    <string name="guide_autostart_transsion">Buka Manajemen mulai otomatis (Auto-start) lalu aktifkan Waktu Sholat. Jika tombol di bawah tidak membuka halaman tersebut, cari \"mulai otomatis\" di Pengaturan HP atau di aplikasi Phone Master.</string>
+    <string name="guide_autostart_xiaomi">Buka Mulai otomatis (Keamanan → Izin → Mulai otomatis) lalu aktifkan Waktu Sholat.</string>
+    <string name="guide_autostart_oppo">Buka Mulai otomatis / Aplikasi startup lalu aktifkan Waktu Sholat.</string>
+    <string name="guide_autostart_vivo">Buka Mulai otomatis di latar belakang (i Manager) lalu aktifkan Waktu Sholat.</string>
+    <string name="guide_autostart_other">Jika HP Anda punya pengaturan \"Mulai otomatis\" / \"Auto-start\", aktifkan untuk Waktu Sholat. Jika tidak ada, langkah ini bisa dilewati.</string>
+    <string name="guide_lock_title">4. Kunci di daftar aplikasi terbaru</string>
+    <string name="guide_lock_desc">Buka daftar aplikasi terbaru (tombol kotak / geser dari bawah), lalu tekan lama atau geser ke bawah kartu Waktu Sholat dan pilih ikon gembok 🔒. Dengan begitu aplikasi tidak ikut ditutup saat \"Bersihkan semua\".</string>
+    <string name="guide_test_title">5. Coba</string>
+    <string name="guide_test_alarm">⏰ Tes alarm 1 menit (lalu kunci layar)</string>
+    <string name="guide_test_alarm_started">Tes alarm dijadwalkan 1 menit lagi. Kunci layar atau tutup aplikasi sekarang, lalu tunggu azan uji berbunyi.</string>
+    <string name="guide_test_waiting">Menunggu tes alarm pukul %1$s…</string>
+    <string name="guide_test_ok">✓ Tes alarm pukul %1$s berbunyi tepat waktu.</string>
+    <string name="guide_test_late">⚠ Tes alarm pukul %1$s terlambat %2$d detik. Periksa pengaturan baterai dan mulai otomatis.</string>
+    <string name="guide_test_missed">✗ Tes alarm pukul %1$s tidak berbunyi. HP membatasi aplikasi di latar belakang; ikuti langkah di atas lalu coba lagi.</string>
+    <string name="guide_test_desc">Tekan tombol di bawah, lalu kembali ke layar utama HP. Azan harus tetap berbunyi. Setelah itu tunggu satu waktu sholat dan cek \"Azan terakhir\" di Pengaturan.</string>
+    <string name="guide_note">Catatan: jika aplikasi dihentikan paksa (Paksa berhenti), Android tidak mengizinkan azan berbunyi sampai aplikasi dibuka lagi. Buka Waktu Sholat sekali agar jadwal azan aktif kembali. Nama menu bisa sedikit berbeda di setiap HP.</string>
+
+    <!-- Pengingat per waktu sholat -->
+    <string name="reminder_hint">Ketuk waktu sholat untuk mengatur pengingat</string>
+    <string name="reminder_dialog_header" translatable="false">%1$s   %2$s</string>
+    <string name="reminder_dialog_title">Alarm pengingat azan</string>
+    <string name="reminder_on_time">Tepat waktu</string>
+    <string name="reminder_before">-%1$d menit</string>
+    <string name="reminder_dialog_note">Tepat waktu = suara azan. Pengingat sebelumnya memakai bunyi notifikasi biasa.</string>
+    <string name="reminder_master_off">Notifikasi &amp; suara azan sedang dimatikan di layar utama, jadi pengingat ini belum berbunyi.</string>
+    <string name="reminder_channel">Pengingat sebelum waktu sholat</string>
+    <string name="reminder_channel_desc">Pengingat 5, 10, atau 15 menit sebelum masuk waktu sholat</string>
+    <string name="reminder_title">%1$s %2$d menit lagi</string>
+    <string name="reminder_text">Masuk waktu %1$s pukul %2$s %3$s</string>
+
+    <!-- Tema -->
+    <string name="theme_title">Tema</string>
+    <string name="theme_toggle">Ganti tema terang/gelap</string>
+    <string name="theme_default">Default (terang siang hari, gelap setelah Maghrib)</string>
+    <string name="theme_system">System (mengikuti tema HP)</string>
+    <string name="theme_light">Light (terang)</string>
+    <string name="theme_dark">Dark (gelap)</string>
+
+    <!-- Tentang -->
+    <string name="about_title">Tentang aplikasi</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_tagline">Jadwal sholat, azan, dan zikir.\nDibuat di Palu, Sulawesi Tengah.</string>
+    <string name="about_support_title">Dukung aplikasi ini</string>
+    <string name="about_support_desc">Aplikasi ini gratis. Anda bisa membantu dengan memberi rating, membagikannya, atau mengirim masukan.</string>
+    <string name="about_rate">⭐  Beri rating di Play Store</string>
+    <string name="about_share">📤  Bagikan aplikasi</string>
+    <string name="about_share_text">Assalamu\'alaikum, coba aplikasi Waktu Sholat: jadwal sholat, azan, kiblat, dan zikir. Ringan dan bisa tanpa internet. %1$s</string>
+    <string name="about_feedback">✉️  Kirim masukan</string>
+    <string name="about_feedback_subject">Masukan Waktu Sholat %1$s</string>
+    <string name="about_privacy">🔒  Kebijakan privasi</string>
+    <string name="about_credits">© 2026 Sandy Mind\nAzan Subuh: %1$s\nPerhitungan jadwal: kriteria Kemenag RI • Data wilayah: Wikidata</string>
+
+    <!-- Restart HP -->
+    <string name="boot_missed_title">Jadwal azan sempat tidak aktif</string>
+    <string name="boot_missed_desc">HP Anda baru dinyalakan ulang, tetapi jadwal azan tidak aktif kembali secara otomatis sampai aplikasi ini dibuka. Azan yang lewat selama itu tidak berbunyi.\n\nAktifkan \"Mulai otomatis\" dan baterai tanpa batasan agar azan tetap berbunyi setelah HP mati atau restart.</string>
+
+    <!-- Widget -->
+    <string name="widget_next">%1$s %2$s</string>
+    <string name="widget_description">Sholat berikutnya, hitung mundur, dan jadwal 5 waktu</string>
+    <string name="guide_widget_title">⭐ Pasang widget di layar utama</string>
+    <string name="guide_widget_desc">Widget menampilkan sholat berikutnya dan jadwal hari ini, serta membantu azan tetap berbunyi di HP yang membatasi aplikasi di latar belakang.</string>
+    <string name="guide_widget_desc_transsion">Di HP Infinix/Tecno, sistem HP membekukan aplikasi yang ditutup sehingga azan bisa tertahan. Widget membantu azan tetap sampai selama layar menyala, tetapi saat layar mati azan bisa tertunda sampai layar dinyalakan. Gunakan \"Tes alarm 1 menit\" di bawah untuk mengecek HP Anda.</string>
+    <string name="guide_widget_button">Pasang widget</string>
+    <string name="guide_widget_manual">Tekan lama area kosong di layar utama → Widget → cari \"Waktu Sholat\" → seret ke layar utama.</string>
+    <string name="diag_widget_ok">✓ Widget: terpasang</string>
+    <string name="diag_widget_missing">• Widget: belum dipasang (disarankan)</string>
+
+    <!-- Tombol utama -->
+    <string name="zikir_short">Zikir</string>
+    <string name="qibla_short">Kiblat</string>
+    <string name="mosque_short">Masjid</string>
+
+    <!-- Lokasi otomatis -->
+    <string name="location_use_mine">📍 Gunakan lokasi saya (otomatis)</string>
+    <string name="location_use_mine_active">📍 Lokasi otomatis aktif • %1$s (ketuk untuk perbarui)</string>
+    <string name="location_offer_title">Gunakan lokasi otomatis?</string>
+    <string name="location_offer_desc">Saat ini jadwal memakai %1$s. Izinkan lokasi agar jadwal sholat dan arah kiblat sesuai tempat Anda berada, dan otomatis menyesuaikan saat Anda bepergian.\n\nLokasi hanya diproses di HP dan tidak dikirim ke mana pun.</string>
+    <string name="location_use">Gunakan lokasi</string>
+    <string name="location_searching">Mencari lokasi…</string>
+    <string name="location_set">Lokasi: %1$s</string>
+    <string name="location_failed">Lokasi tidak ditemukan. Coba lagi di tempat terbuka, atau pilih kabupaten/kota dari daftar.</string>
+    <string name="location_outside">Lokasi Anda di luar Indonesia. Pilih kabupaten/kota dari daftar.</string>
+    <string name="location_denied">Izin lokasi ditolak. Anda tetap bisa memilih kabupaten/kota dari daftar.</string>
+    <string name="location_off_title">Lokasi HP mati</string>
+    <string name="location_off_desc">Aktifkan lokasi (GPS) di HP agar aplikasi bisa menemukan tempat Anda.</string>
+
+    <!-- Kiblat -->
+    <string name="qibla_title">Arah Kiblat</string>
+    <string name="qibla_bearing">Arah kiblat %1$s° dari utara • %2$s km ke Mekkah</string>
+    <string name="qibla_aligned">✓ Menghadap kiblat</string>
+    <string name="qibla_turn_right">Putar ke kanan %1$d°</string>
+    <string name="qibla_turn_left">Putar ke kiri %1$d°</string>
+    <string name="qibla_calibrate_title">Kompas perlu dikalibrasi</string>
+    <string name="qibla_calibrate_desc">Gerakkan HP membentuk angka 8 beberapa kali, lalu jauhkan dari benda logam, magnet, atau casing bermagnet.</string>
+    <string name="qibla_no_sensor_title">HP ini tidak memiliki sensor kompas</string>
+    <string name="qibla_no_sensor_desc">Gunakan sudut di atas dengan kompas biasa: arah kiblat dihitung dari utara, searah jarum jam.</string>
+    <string name="qibla_no_sensor_short">Kiblat %1$s° dari utara</string>
+    <string name="qibla_tips">Tips: pegang HP mendatar, jauhkan dari benda logam dan perangkat elektronik. Sudut kiblat dihitung dari lokasi Anda; arah kompas HP bisa meleset beberapa derajat.</string>
+    <string name="compass_n">U</string>
+    <string name="compass_e">T</string>
+    <string name="compass_s">S</string>
+    <string name="compass_w">B</string>
+    <!-- Koreksi waktu & tanggal Hijriah (1.4.8) -->
+    <string name="correction_section">Koreksi waktu</string>
+    <string name="correction_row">Samakan dengan masjid setempat</string>
+    <string name="correction_edit">Atur</string>
+    <string name="correction_none">Tanpa koreksi (metode Kemenag)</string>
+    <string name="correction_dialog_title">Koreksi waktu sholat</string>
+    <string name="correction_dialog_note">Tambah atau kurangi menit agar jadwal sama dengan masjid di sekitar Anda. Imsak ikut koreksi Subuh.</string>
+    <string name="correction_hijri">Tanggal Hijriah</string>
+    <string name="correction_minutes">%1$+d mnt</string>
+    <string name="correction_days">%1$+d hari</string>
+    <string name="correction_decrease">Kurangi</string>
+    <string name="correction_increase">Tambah</string>
+    <string name="correction_reset">Reset semua</string>
+    <string name="hijri_date">%1$d %2$s %3$d H</string>
+    <string-array name="hijri_months">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabiul Awal</item>
+        <item>Rabiul Akhir</item>
+        <item>Jumadil Awal</item>
+        <item>Jumadil Akhir</item>
+        <item>Rajab</item>
+        <item>Sya\'ban</item>
+        <item>Ramadhan</item>
+        <item>Syawal</item>
+        <item>Dzulqa\'dah</item>
+        <item>Dzulhijjah</item>
+    </string-array>
+</resources>
